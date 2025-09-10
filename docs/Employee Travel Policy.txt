@@ -1,0 +1,7 @@
+Employee Travel Policy (v3)
+Purpose: Define reimbursement rules for business travel.
+1. Flights: Economy class required unless VP-approved exception.
+2. Hotels: Up to $250/night in major cities.
+3. Meals: Daily per-diem of $70 inclusive of tips.
+4. Ground: Use rideshare or public transport when reasonable.
+5. Receipts: Required for expenses over $25. Submit within 14 days.

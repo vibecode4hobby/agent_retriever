@@ -1,0 +1,7 @@
+Quarterly Financial Summary - Q2
+Revenue: $42M (+6% QoQ)
+COGS: $18M
+Gross Margin: 57%
+Opex: $19M
+Net Income: $3.2M
+Notes: Strong performance in enterprise, soft in SMB.
